@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Dependencies (if added in future)
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
